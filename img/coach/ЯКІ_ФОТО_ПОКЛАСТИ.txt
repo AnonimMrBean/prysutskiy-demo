@@ -1,2 +1,0 @@
-Фото сюди кладе скрипт photo_studio/імпорт.bat — вручну нічого робити не треба.
-Див. F:\Prysutskiy_projects\photo_studio\ПРОМПТИ.md
